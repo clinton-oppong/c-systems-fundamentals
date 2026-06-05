@@ -1,0 +1,23 @@
+# Compiled binaries
+arrays
+arrow
+cfunda
+digital_clock
+dynamic1
+hello
+ncurses
+pass
+pointers
+strings
+test3
+types
+
+# Object files and intermediate build artifacts
+*.o
+*.i
+
+# macOS debug symbols
+*.dSYM/
+
+# macOS metadata
+.DS_Store
